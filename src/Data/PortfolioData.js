@@ -1,20 +1,31 @@
 export const portfolioData = {
     name: "Vinay Kumar KS",
-    title: "Full Stack .NET Developer",
+    title: "Software Engineer(Engineer 2)",
     email: "vinaykumarks87@gmail.com",
-    phone: "8792205547",
+    phone: "8792205547 | 9113044950",
     linkedin: "linkedin.com/in/vinaykumarks007",
-    summary: "Software Engineer with more than 2 years of experience. Currently working on Philips Healthcare IGT project with Azure DevOps – managing PRs, gating, code health checks, AI code reviews and JFrog for package management. Previously worked on building scalable web apps using React.js, ASP.NET Core, Web API, SQL Server, and EF Core. Strong problem solver with a track record of delivering reliable and maintainable enterprise solutions. Full Stack Developer with experience building and maintaining web applications using ASP.NET Core and React. Skilled in the full software development lifecycle, from requirement gathering to deployment and maintenance. A proactive problem-solver with a strong focus on writing clean, efficient code and a keen interest in expanding expertise into Angular.js and cloud technologies.",
+    summary: "Software Engineer with around 3 years of professional experience in healthcare technology and software development. Currently working as an Engineer 2 at WS Audiology, contributing to healthcare application development using C#, .NET and microservices architecture. Experienced in delivering user stories, managing change requests, troubleshooting technical issues, and collaborating across teams to support quality deliverables. Strong analytical, problem-solving and communication skills, with an interest in technical project delivery and stakeholder coordination.",
     skills: [
         { category: "Frontend", list: "React.js, HTML, CSS, JavaScript" },
         { category: "Backend", list: "C#, .NET, ASP.NET Core (6+), Web API, LINQ, EF-Core" },
-        { category: "Databases", list: "SQL Server" },
+        { category: "Databases", list: "SQL Server , Azure Cosmos DB" },
         { category: "API & Architecture", list: "REST API, Repository Pattern, Dependency Injection" },
-        { category: "Security", list: "JWT" },
-        { category: "DevOps & Tools", list: "Git, GitLab/GitHub, Agile/Kanban, Visual Studio, Postman, Swagger, IIS" },
+        { category: "Security", list: "JWT Authentication , Authorization, Jfrog" },
+        { category: "DevOps & Tools", list: "Git, GitLab/GitHub, Agile/Kanban, Visual Studio, Postman, Swagger, IIS , Azure Devops" },
         { category: "Testing", list: "XUnit, Unit and Integration testing" },
     ],
     experience: [
+           {
+            company: "WSAudiology(WSA)",
+            role: "Engineer 2",
+            period: "Jun 2026 - Jan 2027",
+            description: [
+                  	"Contribute to the development and maintenance of FitXP, a healthcare application for hearing-aid fitting and programming, using C#, .NET and microservices architecture.",
+ 	                "Work across multiple bounded contexts, supporting service-to-service communication and integration within a Domain-Driven Design architecture.",
+ 	                "Deliver assigned user stories, change requests and bug fixes while troubleshooting technical issues and maintaining backend service quality.",
+ 	                "Collaborate with team members and technical stakeholders to understand requirements, resolve dependencies and support timely feature delivery."
+            ]
+        },
           {
             company: "AlgoStack Technologies Pvt Ltd",
             role: "Software Engineer",
@@ -43,6 +54,11 @@ export const portfolioData = {
       
     ],
     projects: [
+         {
+            name: "FitXP Healthcare Application",
+            description: " 	Contribute to the development and maintenance of FitXP, a healthcare application for hearing-aid fitting and programming, using C#, .NET and microservices architecture.",
+            tech: ["C#", ".NET Core","React", "Git", "Azure DevOps", "Visual Studio", "Jfrog Artifactory","Unit Testing"]
+        },
          {
             name: "IGT Imaging Workflow Module",
             description: "Developed and maintained backend components for imaging workflows. Collaborated with cross-functional teams to ensure seamless integration across modules.",
